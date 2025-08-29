@@ -1,0 +1,14 @@
+Flask
+pyodbc
+Werkzeug
+pandas
+openpyxl
+python-dateutil
+Pillow
+secure-smtplib
+python-dotenv
+Jinja2
+MarkupSafe
+itsdangerous
+click
+blinker
